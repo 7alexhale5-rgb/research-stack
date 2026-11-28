@@ -20,6 +20,8 @@ Add these to the Step 0.5 spine, merged with the topic's own sub-questions:
    and in AI answers, and why (content depth, links, schema, freshness)?
 3. **Technical health:** what blocks indexing or ranking on the target: Core Web Vitals,
    crawlability, structured-data validity, internal linking?
+4. **Page-set demand and risk** (only for runs before a programmatic build): is there measured
+   demand for the page set, and what is its doorway and scaled-content risk? See `programmatic-seo`.
 
 ## Tool stack
 
@@ -38,6 +40,8 @@ then free fallbacks. Skip anything not relevant to the sub-questions.
 | `crux`               | free            | Field Core Web Vitals per origin and URL                           | low-traffic origin (no CrUX data)              |
 | `schema-validator`   | free            | Structured-data validity and rich-result eligibility               | no target URL                                  |
 | `firecrawl`          | freemium        | Map and crawl the target or a competitor for an on-page audit     | default depth with no target                   |
+| `seranking`          | paid (MCP)      | Rank tracking, audits, local listings, AI visibility              | no plan or not configured                      |
+| `windsor`            | paid (MCP)      | GA4, Search Console, Ads and Business Profile in one query        | the target's sources are not connected         |
 
 **Free-only path:** `pagespeed` + `crux` + `schema-validator` + web search scoped to the SERP
 (`"{query}"`, then read the top results) + `site:` queries for indexed-page counts. Say in the
