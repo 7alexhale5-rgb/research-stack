@@ -40,6 +40,8 @@ then free fallbacks. Skip anything not relevant to the sub-questions.
 | `crux`               | free            | Field Core Web Vitals per origin and URL                           | low-traffic origin (no CrUX data)              |
 | `schema-validator`   | free            | Structured-data validity and rich-result eligibility               | no target URL                                  |
 | `firecrawl`          | freemium        | Map and crawl the target or a competitor for an on-page audit     | default depth with no target                   |
+| `seranking`          | paid (MCP)      | Rank tracking, audits, local listings, AI visibility              | no plan or not configured                      |
+| `windsor`            | paid (MCP)      | GA4, Search Console, Ads and Business Profile in one query        | the target's sources are not connected         |
 
 **Free-only path:** `pagespeed` + `crux` + `schema-validator` + web search scoped to the SERP
 (`"{query}"`, then read the top results) + `site:` queries for indexed-page counts. Say in the

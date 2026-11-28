@@ -135,7 +135,9 @@ Evidence for each line: `docs/research/2026-10-01-v3-tooling-dossier.md`.
 | [PageSpeed Insights API](https://developers.google.com/speed/docs/insights/v5/get-started) `pagespeed` | api | free | `[PSI]` | seo, perf | Lab Lighthouse plus field CrUX data for one URL | `lighthouse` |
 | [Schema.org validator and Rich Results Test](https://validator.schema.org) `schema-validator` | builtin | free | `[SCHEMA]` | seo | Structured data validity and rich-result eligibility | - |
 | [Semrush](https://www.semrush.com/kb/1618-mcp) `semrush` | mcp | paid | `[SEM]` | seo | Keyword gap, domain analytics, position tracking | `websearch` |
+| [SE Ranking](https://seranking.com/api.html) `seranking` | mcp | paid | `[SER]` | seo | Rank tracking, site audits, local listings, AI search visibility (SE Visible) | `websearch` |
 | [SpyFu](https://developer.spyfu.com) `spyfu` | api | paid | `[SPY]` | seo, content, market | Competitor organic and PPC keywords, ad copy history, domain overlap | `websearch` |
+| [Windsor.ai](https://windsor.ai/) `windsor` | connector | paid | `[WIN]` | seo | GA4, Search Console, Google Ads, Business Profile and Meta for one site in one query | `gsc` |
 | [Awwwards and Dribbble (site search)](https://www.awwwards.com) `awwwards` | builtin | free | `[AWW]` | ui-ux | Visual direction and interaction inspiration | - |
 | [Baymard Institute](https://baymard.com) `baymard` | builtin | freemium | `[BAY]` | ui-ux | E-commerce UX benchmarks and checkout research | - |
 | [Figma MCP](https://help.figma.com/hc/en-us/articles/32132100833559) `figma` | mcp | freemium | `[FIG]` | ui-ux | Component tree, variables and Code Connect from your own files | - |

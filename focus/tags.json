@@ -17,7 +17,9 @@
         "CRUX",
         "SCHEMA",
         "AEO",
-        "FC"
+        "FC",
+        "SER",
+        "WIN"
       ],
       "pathways": [
         "design",

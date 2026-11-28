@@ -2009,5 +2009,53 @@
     "docs": "https://github.com/yt-dlp/yt-dlp",
     "verified": "2026-10-01",
     "notes": "YouTube blocks many cloud IPs; run locally or skip."
+  },
+  "seranking": {
+    "id": "seranking",
+    "name": "SE Ranking",
+    "kind": "mcp",
+    "cost": "paid",
+    "best_at": "Rank tracking, site audits, local listings, AI search visibility (SE Visible)",
+    "focus": [
+      "seo"
+    ],
+    "source_tag": "SER",
+    "detect": {
+      "mcp": [
+        "mcp__seranking__"
+      ],
+      "env": [
+        "SE_RANKING_API_KEY"
+      ],
+      "cli": []
+    },
+    "docs": "https://seranking.com/api.html",
+    "verified": "2026-11-22",
+    "fallback": "websearch",
+    "notes": "Paid plan. A claude.ai connector is named by id, so add its mcp__<id>__ prefix to detect locally."
+  },
+  "windsor": {
+    "id": "windsor",
+    "name": "Windsor.ai",
+    "kind": "connector",
+    "cost": "paid",
+    "best_at": "GA4, Search Console, Google Ads, Business Profile and Meta for one site in one query",
+    "focus": [
+      "seo"
+    ],
+    "source_tag": "WIN",
+    "detect": {
+      "mcp": [
+        "mcp__windsor__"
+      ],
+      "env": [
+        "WINDSOR_API_KEY"
+      ],
+      "cli": []
+    },
+    "docs": "https://windsor.ai/",
+    "verified": "2026-11-22",
+    "fallback": "gsc",
+    "notes": "Paid. Reads only the sources connected in the Windsor account. A claude.ai connector is named by id, so add its mcp__<id>__ prefix to detect locally."
   }
 }
