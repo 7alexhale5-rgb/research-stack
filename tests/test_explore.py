@@ -53,7 +53,7 @@ class Links(unittest.TestCase):
     def test_other_hosts_and_bad_ids_are_refused(self):
         for bad in ("https://claude.ai.evil.com/artifact/HB8Lj4rmAnzNZhMCkiKWX3",
                     "http://claude.ai/artifact/HB8Lj4rmAnzNZhMCkiKWX3",
-                    "https://claude.ai@evil.com/artifact/HB8Lj4rmAnzNZhMCkiKWX3",
+                    "https://claude.ai@evil.example/artifact/HB8Lj4rmAnzNZhMCkiKWX3",
                     "https://claude.ai/artifact/evil.com%2F", "https://claude.ai/artifact/0OIl0OIl0OIl0OIl0",
                     "https://claude.ai/artifact/" + "z" * 22, "file:///etc/passwd"):
             with self.assertRaises(ValueError, msg=bad):
