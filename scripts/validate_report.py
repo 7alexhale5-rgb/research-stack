@@ -59,6 +59,7 @@ TAGS = {
     "XS",
     "PAR",
     "KAGI",
+    "EXPLORE",
 }
 
 

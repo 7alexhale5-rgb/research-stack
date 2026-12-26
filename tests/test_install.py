@@ -35,7 +35,8 @@ class InstallTest(unittest.TestCase):
                 self.assertEqual((skill / rel).read_text(encoding="utf-8"), body, rel)
             self.assertTrue(stale.exists(), "install must never delete")
             self.assertIn("references/old-private-notes.md", r.stdout)
-            for rel in ["SKILL.md", "focus/seo.md", "references/tool-registry.json", "scripts/gather.py"]:
+            for rel in ["SKILL.md", "focus/seo.md", "references/tool-registry.json", "scripts/gather.py",
+                        "scripts/explore.py", "references/made-already.md"]:
                 self.assertTrue((skill / rel).exists(), rel)
             cmd = Path(home, ".claude/commands/research-stack.md").read_text(encoding="utf-8")
             self.assertTrue(cmd.startswith("---\ndescription:"), "command keeps its front matter")
