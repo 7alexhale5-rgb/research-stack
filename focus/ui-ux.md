@@ -31,6 +31,7 @@ patterns, Figma, components, dashboards, checkout or usability. Bundle: none by 
 | `playwright`| free (MCP)     | Walk a live competitor flow and screenshot each step                      | the flow is behind a login         |
 | `nngroup`   | free           | Usability research and heuristics                                         | never skip for a usability claim   |
 | `baymard`   | freemium       | E-commerce and checkout benchmarks                                        | not commerce                       |
+| `claude-explore` | free (CLI) | Working pages, charts, calculators and interactions people made with Claude, with source | nothing is being built |
 | `awwwards`  | free           | Visual direction and interaction ideas                                    | the question is about usability    |
 
 **Free-only path:** `playwright` screenshots of 3 to 5 live competitor flows, plus `nngroup` and

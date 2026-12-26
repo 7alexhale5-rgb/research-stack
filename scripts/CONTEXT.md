@@ -13,6 +13,8 @@ dependency-free. Paths relative to the repo root.
   `agree`, `eval` over a brief and hunter evidence cards (hunter/gatherer mode,
   `references/hunter-gatherer.md`). Its rubric follows `references/jev-question-design.md`;
   change a wording only with an `eval` run against labels.
+- `scripts/explore.py`: `search` and `open` over public Claude artifacts
+  (`references/made-already.md`).
 - Consumers: `SKILL.md` Steps 0.4, 1, 3H and 8.5; development-protocol's port (same files under
   `skills/research-stack/scripts/`); CI.
 - Missing input: a check with no test in `tests/` is not shipped.
@@ -21,7 +23,8 @@ dependency-free. Paths relative to the repo root.
 
 1. Python 3.9+ standard library only. No network except `validate_report.py citations`, which
    keeps its SSRF guard and DNS pinning, and `gather.py score --scorer jev`, which posts only to
-   the official TypeSafe or Cloudflare endpoint and never sends a card marked internal.
+   the official TypeSafe or Cloudflare endpoint and never sends a card marked internal, and
+   `explore.py`, which only reads claudeexplore.com and the public artifact host.
 2. Never write to the report, the cards or the registry; never print a key's value (`probe` reports "key
    set" or "missing" only).
 3. Both scripts must find the manifest in either layout: `focus/` (standalone) or

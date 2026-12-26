@@ -38,6 +38,8 @@ when installed with `install.sh`):
 - `focus/tags.json` and `focus/<tag>.md`: the focus manifest and one lens per tag.
 - `references/tool-registry.json`: every tool and connector the stack knows, with how to detect
   it, what it is best at, its source tag and its free fallback.
+- `references/made-already.md` and `scripts/explore.py`: find something people already made with
+  Claude, open its source, and say what was reused or why nothing fit.
 - `scripts/focus_check.py`: `suggest` tags for a topic, `plan` the tools for tags, `probe` keys
   and CLIs, and `lint` the lenses against the registry.
 - `references/hunter-gatherer.md` and `scripts/gather.py`: hunter/gatherer mode (Step 3H), the
@@ -401,6 +403,7 @@ Apply the Step 1 discipline filter first. Fire only sources that are up and rele
 | Scraper search                   | `HAS_SCRAPER`                  | Depth-gated. Without it: web search for URLs, then fetch each page.                                                         |
 | Independent index search         | `HAS_INDEX_SEARCH`             | A second index for corroboration or de-duplicated results. Budget-capped per run.                                           |
 | Code and library docs            | relevant sub-question          | Official docs, the repo, `gh`. Optional docs tool.                                                                          |
+| Already made (Claude artifacts)  | the topic is something to build | `scripts/explore.py search`, then `open` the best match. Tag `[EXPLORE:title]`. Nothing fits is a finding: say so.           |
 | Legal                            | relevant sub-question          | Official sources first. A blog never outranks a statute.                                                                    |
 
 Invocation details and fallbacks: `references/providers.md` (Round 2).

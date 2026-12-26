@@ -223,6 +223,14 @@ Read the library's official docs for the version in use, the changelog, and the 
 `gh issue list -R owner/repo --search "{Q}"`. If a version-aware docs tool such as Context7 is
 connected, use it for current API syntax. Tag `[CODE]`.
 
+## Round 2: already made with Claude (free)
+
+When a sub-question is about something to build, search the public artifacts before describing it
+from nothing: `python3 scripts/explore.py search "{two or three plain words}"`, then
+`open <link> --out <scratch file>` on the best match. No key, no sign-in. It exits 3 when nothing
+fits. Rules, coverage and licence limits: `references/made-already.md`. Tag `[EXPLORE:title]`.
+Weight Low as evidence of what is true; use it for how a thing can be built.
+
 ## Round 2: legal and regulatory (free first)
 
 Go to the statute, the regulator's own site, or the court record. If your team has a legal
@@ -352,6 +360,7 @@ Tag every finding with every source behind it. Combine tags in one bracket with 
 | `[LDH]`                 | Legal Data Hunter (legal database with verifiable citations) |
 | `[CODE]`                | Library docs, repo, releases, issues                      |
 | `[BR]`, `[EXA]`, `[TV]` | Independent index search (Brave, Exa, Tavily)             |
+| `[EXPLORE:title]`       | Public Claude artifact, as an example of how to build it  |
 | `[NB]`                  | Grounded notebook tool                                    |
 | `[CACHE]`               | Finding reused from the research cache                    |
 | `[LLM-analysis]`        | Model analysis of gathered material. Never a fact source. |

@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Added
+
+- `scripts/explore.py` and `references/made-already.md`: search public Claude artifacts, open the
+  source of a match, and state what was reused or that nothing fit. New tag `[EXPLORE:title]` and
+  registry tool `claude-explore`.
+
 ### Fixed
 
 - Require a separator before comments after quoted or flow values. Preserve complete

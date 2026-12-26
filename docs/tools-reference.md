@@ -140,6 +140,7 @@ Evidence for each line: `docs/research/2026-10-01-v3-tooling-dossier.md`.
 | [Windsor.ai](https://windsor.ai/) `windsor` | connector | paid | `[WIN]` | seo | GA4, Search Console, Google Ads, Business Profile and Meta for one site in one query | `gsc` |
 | [Awwwards and Dribbble (site search)](https://www.awwwards.com) `awwwards` | builtin | free | `[AWW]` | ui-ux | Visual direction and interaction inspiration | - |
 | [Baymard Institute](https://baymard.com) `baymard` | builtin | freemium | `[BAY]` | ui-ux | E-commerce UX benchmarks and checkout research | - |
+| [Claude Explore (public artifacts)](https://claudeexplore.com) `claude-explore` | cli | free | `[EXPLORE]` | ui-ux | Pages, charts, calculators and interactions already made with Claude, with readable source | - |
 | [Figma MCP](https://help.figma.com/hc/en-us/articles/32132100833559) `figma` | mcp | freemium | `[FIG]` | ui-ux | Component tree, variables and Code Connect from your own files | - |
 | [Mobbin](https://mobbin.com) `mobbin` | mcp | paid | `[MOB]` | ui-ux | Real app screens and flows by pattern (onboarding, paywall, checkout) | `refero` |
 | [Nielsen Norman Group (site search)](https://www.nngroup.com) `nngroup` | builtin | free | `[NNG]` | ui-ux | Evidence-based usability guidance | - |

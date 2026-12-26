@@ -302,6 +302,27 @@
     "docs": "https://platform.claude.com/docs",
     "verified": "2026-10-01"
   },
+  "claude-explore": {
+    "id": "claude-explore",
+    "name": "Claude Explore (public artifacts)",
+    "kind": "cli",
+    "cost": "free",
+    "best_at": "Pages, charts, calculators and interactions already made with Claude, with readable source",
+    "focus": [
+      "ui-ux"
+    ],
+    "source_tag": "EXPLORE",
+    "detect": {
+      "mcp": [],
+      "env": [],
+      "cli": [
+        "python3"
+      ]
+    },
+    "docs": "https://claudeexplore.com",
+    "verified": "2026-12-26",
+    "notes": "scripts/explore.py search|open; no key. Independent directory, not Anthropic's. No licence stated: references/made-already.md."
+  },
   "claude-subagent": {
     "id": "claude-subagent",
     "name": "Claude subagent (fresh context)",
